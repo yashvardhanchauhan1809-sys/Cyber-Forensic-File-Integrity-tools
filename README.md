@@ -1,3 +1,6 @@
 # Cyber Forensics & Network Security Tools
 Python scripts developed for digital evidence integrity verification (SHA-256) and localhost port scanning.
-- **Hands-on Areas:** Cryptographic Hashing (SHA-256), Localhost Port Scanning, Windows Event Log Inspection, and Email Header Analysis.
+
+- **Included Scripts:**
+  1. `hash_checker.py` – Generates SHA-256 cryptographic hashes using Python's `hashlib` to verify file integrity and detect data tampering.
+  2. `port_scanner.py` – Scans common network ports on localhost (`127.0.0.1`) using Python's `socket` module for basic network security testing.
